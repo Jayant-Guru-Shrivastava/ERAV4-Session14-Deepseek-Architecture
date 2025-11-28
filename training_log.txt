@@ -1,0 +1,570 @@
+Using device: cuda
+Total parameters: 1,022,248,704
+Model compiled with reduce-overhead mode
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Starting training from step 0 to 10000
+Effective batch size: 8
+step 1/10000 | loss 11.2808
+step 50/10000 | loss 6.2186
+step 100/10000 | loss 5.7492
+step 150/10000 | loss 5.5949
+step 200/10000 | loss 5.3188
+step 250/10000 | loss 4.6900
+step 300/10000 | loss 4.8661
+step 350/10000 | loss 4.5048
+step 400/10000 | loss 4.3631
+step 450/10000 | loss 4.7832
+step 500/10000 | loss 4.5907
+
+=== sample at step 500 ===
+ pass'd in safety through the narrow seas,
+And with his troops doth march amain to London;
+And many giddy people flock to him his son.
+
+Provost:
+
+That I am there?
+
+KING EDWARD IV:
+That thou, good is but this night:
+But I am here to all your brother, and a good
+And bid'd up in the loss,
+That I am so much to me
+=== end sample ===
+
+step 550/10000 | loss 4.6243
+step 600/10000 | loss 4.3665
+step 650/10000 | loss 4.5686
+step 700/10000 | loss 3.9006
+step 750/10000 | loss 4.3656
+step 800/10000 | loss 4.2123
+step 850/10000 | loss 4.1540
+step 900/10000 | loss 4.2896
+step 950/10000 | loss 4.1541
+step 1000/10000 | loss 3.9429
+
+=== sample at step 1000 ===
+ you shall find
+No public benefit which you receive
+But it proceeds or comes from them to you
+And no way from yourselves. What do you think,
+And I find your good friends with the world
+That you shall not make my brother.
+
+First Keeper:
+I mean, my lord, you have not so,
+And bear the king, and your good father's son
+And give you know your daughter's king.
+
+MENEN
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 1050/10000 | loss 3.6132
+step 1100/10000 | loss 3.6694
+step 1150/10000 | loss 3.4533
+step 1200/10000 | loss 3.7795
+step 1250/10000 | loss 3.5658
+step 1300/10000 | loss 3.8442
+step 1350/10000 | loss 2.8951
+step 1400/10000 | loss 2.8068
+step 1450/10000 | loss 3.0421
+step 1500/10000 | loss 2.8248
+
+=== sample at step 1500 ===
+
+How now, Abhorson? what's the news with you?
+
+ABHORSON:
+Truly, sir, I would desire you have been a bawd,
+And, to set the baw or two such.
+
+ELBOW:
+Sir, sir; I prithee, for I am sure of
+the tongue, and my master's daughter is as a
+the way? I have a little better to the maid
+=== end sample ===
+
+step 1550/10000 | loss 3.0616
+step 1600/10000 | loss 3.0032
+step 1650/10000 | loss 3.1318
+step 1700/10000 | loss 2.1095
+step 1750/10000 | loss 2.1018
+step 1800/10000 | loss 1.9468
+step 1850/10000 | loss 2.2175
+step 1900/10000 | loss 2.3313
+step 1950/10000 | loss 2.3440
+step 2000/10000 | loss 1.1669
+
+=== sample at step 2000 ===
+IO:
+My lord, here comes the rascal I spoke of; here with
+the provost.
+
+ESCALUS:
+In very good time: what of it is a year more
+cman to him.
+
+POMPEY:
+You are to learn to the cause of the other,
+a-in-pence: and do till he enter from hence, it
+you?
+
+POMPEY:
+Why,
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 2050/10000 | loss 1.2792
+step 2100/10000 | loss 1.3574
+step 2150/10000 | loss 1.3778
+step 2200/10000 | loss 1.4512
+step 2250/10000 | loss 1.4416
+step 2300/10000 | loss 1.5519
+step 2350/10000 | loss 0.7492
+step 2400/10000 | loss 0.8003
+step 2450/10000 | loss 0.8141
+step 2500/10000 | loss 0.8777
+
+=== sample at step 2500 ===
+ld think, sister.
+
+PERDITA:
+Ay, good brother, or go about to think.
+
+AUTOLYCUS:
+He hath been plaints; though his flight be a daughter.
+
+POLIXENES:
+I am a gentleman of him; though I
+He he was more than aught he of marriage
+But him he is seldom.
+
+POLIXENES:
+Come your flesh
+That should be imp
+=== end sample ===
+
+step 2550/10000 | loss 0.8488
+step 2600/10000 | loss 0.9072
+step 2650/10000 | loss 0.8607
+step 2700/10000 | loss 0.5507
+step 2750/10000 | loss 0.6068
+step 2800/10000 | loss 0.5610
+step 2850/10000 | loss 0.5836
+step 2900/10000 | loss 0.5922
+step 2950/10000 | loss 0.7785
+step 3000/10000 | loss 0.3839
+
+=== sample at step 3000 ===
+ twofold vigour lift me up
+To reach at victory above my head,
+Add proof unto mine armour with thy prayers;
+And with thy blessings steel my lance's point,
+That it may enter Mowbray's waxen coat,
+And furbish new the name of John a Gaunt,
+Even in the lusty havior of his son.
+The means men of his son's point,
+That he would have streworn
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 3050/10000 | loss 0.3854
+step 3100/10000 | loss 0.4043
+step 3150/10000 | loss 0.4903
+step 3200/10000 | loss 0.4513
+step 3250/10000 | loss 0.5060
+step 3300/10000 | loss 0.5277
+step 3350/10000 | loss 0.2282
+step 3400/10000 | loss 0.3508
+step 3450/10000 | loss 0.3024
+step 3500/10000 | loss 0.3506
+
+=== sample at step 3500 ===
+This is the fruit of rashness! Mark'd you not
+How that the guilty kindred of the queen
+Look'd pale when they did hear of Clarence' death?
+O, they did urge it still unto the king!
+God will revenge it. But come, let us in,
+To comfort Edward with our company.
+
+BUCKINGHAM:
+We wait upon your grace.
+
+Boy:
+Tell me, good grandam
+=== end sample ===
+
+step 3550/10000 | loss 0.2916
+step 3600/10000 | loss 0.3365
+step 3650/10000 | loss 0.3785
+step 3700/10000 | loss 0.1936
+step 3750/10000 | loss 0.2488
+step 3800/10000 | loss 0.1979
+step 3850/10000 | loss 0.2429
+step 3900/10000 | loss 0.2446
+step 3950/10000 | loss 0.2424
+step 4000/10000 | loss 0.1115
+
+=== sample at step 4000 ===
+
+Attorney'd at your service.
+
+ISABELLA:
+O, give me pardon,
+That I, your vassal, have employ'd and pain'd
+Your unknown sovereignty!
+
+DUKE VINCENTIO:
+You are pardon'd, Isabel:
+And now, dear maid, be you as free to us.
+Your brother's death, I know, sits at your heart;
+And you may marvel why I obscured
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 4050/10000 | loss 0.1779
+step 4100/10000 | loss 0.2563
+step 4150/10000 | loss 0.2674
+step 4200/10000 | loss 0.2376
+step 4250/10000 | loss 0.2492
+step 4300/10000 | loss 0.2636
+step 4350/10000 | loss 0.1755
+step 4400/10000 | loss 0.1999
+step 4450/10000 | loss 0.1883
+step 4500/10000 | loss 0.1830
+
+=== sample at step 4500 ===
+roke,
+To melt myself away in water-drops!
+Good king, great king, and yet not greatly good,
+An if my word be sterling yet in England,
+Let it command a mirror hither straight,
+That it may show me what a face I have,
+Since it is bankrupt of his majesty.
+
+HENRY BOLINGBROKE:
+Go some of you and fetch a looking-glass.
+
+NORTH
+=== end sample ===
+
+step 4550/10000 | loss 0.1653
+step 4600/10000 | loss 0.2963
+step 4650/10000 | loss 0.2156
+step 4700/10000 | loss 0.1729
+step 4750/10000 | loss 0.1835
+step 4800/10000 | loss 0.1865
+step 4850/10000 | loss 0.1644
+step 4900/10000 | loss 0.1991
+step 4950/10000 | loss 0.2136
+step 5000/10000 | loss 0.1742
+
+=== sample at step 5000 ===
+roof'd the city,
+Ere so prevail'd with me: it will in time
+Win upon power and throw forth greater themes
+For insurrection's arguing.
+
+MENENIUS:
+This is strange.
+
+MARCIUS:
+Go, get you home, you fragments!
+
+Messenger:
+Where's Caius Marcius?
+
+MARCIUS:
+Here: what's Caius Marcius?
+
+
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 5050/10000 | loss 0.1486
+step 5100/10000 | loss 0.1788
+step 5150/10000 | loss 0.2254
+step 5200/10000 | loss 0.1745
+step 5250/10000 | loss 0.2416
+step 5300/10000 | loss 0.1622
+step 5350/10000 | loss 0.1448
+step 5400/10000 | loss 0.1477
+step 5450/10000 | loss 0.1869
+step 5500/10000 | loss 0.1788
+
+=== sample at step 5500 ===
+.
+
+COMINIUS:
+Who's yonder,
+That does appear as he were flay'd? O gods
+He has the stamp of Marcius; and I have
+Before-time seen him thus.
+
+MARCIUS:
+
+COMINIUS:
+The shepherd knows not thunder from a tabour
+More than I know the sound of Marcius' tongue
+From every meaner man.
+
+MARCIUS:
+
+=== end sample ===
+
+step 5550/10000 | loss 0.2052
+step 5600/10000 | loss 0.1923
+step 5650/10000 | loss 0.1578
+step 5700/10000 | loss 0.1747
+step 5750/10000 | loss 0.1511
+step 5800/10000 | loss 0.1547
+step 5850/10000 | loss 0.1842
+step 5900/10000 | loss 0.1930
+step 5950/10000 | loss 0.1838
+step 6000/10000 | loss 0.1054
+
+=== sample at step 6000 ===
+
+BRAKENBURY:
+With this, my lord, myself have nought to do.
+
+GLOUCESTER:
+Naught to do with mistress Shore! I tell thee, fellow,
+He that doth naught with her, excepting one,
+Were best he do it secretly, alone.
+
+BRAKENBURY:
+What one, my lord?
+
+GLOUCESTER:
+Her
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 6050/10000 | loss 0.1592
+step 6100/10000 | loss 0.1456
+step 6150/10000 | loss 0.1621
+step 6200/10000 | loss 0.1782
+step 6250/10000 | loss 0.2019
+step 6300/10000 | loss 0.1780
+step 6350/10000 | loss 0.1846
+step 6400/10000 | loss 0.1143
+step 6450/10000 | loss 0.1409
+step 6500/10000 | loss 0.1260
+
+=== sample at step 6500 ===
+,
+Transparent heretics, be burnt for liars!
+One fairer than my love! the all-seeing sun
+Ne'er saw her match since first the world begun.
+
+BENVOLIO:
+Tut, you saw her fair, none else being by,
+Herself poised with herself in either eye:
+But in that crystal scales let there be weigh'd
+Your lady's love against some other maid
+That I will show you
+=== end sample ===
+
+step 6550/10000 | loss 0.1844
+step 6600/10000 | loss 0.1626
+step 6650/10000 | loss 0.1666
+step 6700/10000 | loss 0.1235
+step 6750/10000 | loss 0.1402
+step 6800/10000 | loss 0.1329
+step 6850/10000 | loss 0.1206
+step 6900/10000 | loss 0.1630
+step 6950/10000 | loss 0.2327
+step 7000/10000 | loss 0.1636
+
+=== sample at step 7000 ===
+ that I live and for that will I die.
+
+KING RICHARD II:
+Cousin, throw up your gage; do you begin.
+
+HENRY BOLINGBROKE:
+O, God defend my soul from such deep sin!
+Shall I seem crest-fall'n in my father's sight?
+Or with pale beggar-fear impeach my height
+Before this out-dared dast
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 7050/10000 | loss 0.1226
+step 7100/10000 | loss 0.1601
+step 7150/10000 | loss 0.1822
+step 7200/10000 | loss 0.1439
+step 7250/10000 | loss 0.1688
+step 7300/10000 | loss 0.2264
+step 7350/10000 | loss 0.0974
+step 7400/10000 | loss 0.1376
+step 7450/10000 | loss 0.1293
+step 7500/10000 | loss 0.1785
+
+=== sample at step 7500 ===
+ father
+Was Duke of Milan; and thou his only heir
+And princess no worse issued.
+
+MIRANDA:
+O the heavens!
+What foul play had we, that we came from thence?
+Or blessed was't we did?
+
+PROSPERO:
+Both, both, my girl:
+By foul play, as thou say'st, were we heaved thence,
+But blessedly holp hither.
+
+MIRAN
+=== end sample ===
+
+step 7550/10000 | loss 0.1315
+step 7600/10000 | loss 0.1951
+step 7650/10000 | loss 0.1588
+step 7700/10000 | loss 0.1374
+step 7750/10000 | loss 0.1288
+step 7800/10000 | loss 0.1428
+step 7850/10000 | loss 0.1203
+step 7900/10000 | loss 0.1919
+step 7950/10000 | loss 0.1214
+step 8000/10000 | loss 0.0843
+
+=== sample at step 8000 ===
+Third Citizen:
+He's not confirm'd; we may deny him yet.
+
+Second Citizen:
+And will deny him:
+I'll have five hundred voices of that sound.
+
+First Citizen:
+I twice five hundred and their friends to piece 'em.
+
+BRUTUS:
+Get you hence instantly, and tell those friends,
+They have chose a consul that will from them take
+Their liberties; make them of no more voice
+
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 8050/10000 | loss 0.1118
+step 8100/10000 | loss 0.1370
+step 8150/10000 | loss 0.1182
+step 8200/10000 | loss 0.1889
+step 8250/10000 | loss 0.1352
+step 8300/10000 | loss 0.1561
+step 8350/10000 | loss 0.1156
+step 8400/10000 | loss 0.1167
+step 8450/10000 | loss 0.0955
+step 8500/10000 | loss 0.1089
+
+=== sample at step 8500 ===
+reth not, he moveth not;
+The ape is dead, and I must conjure him.
+I conjure thee by Rosaline's bright eyes,
+By her high forehead and her scarlet lip,
+By her fine foot, straight leg and quivering thigh
+And the demesnes that there adjacent lie,
+That in thy likeness thou appear to us!
+
+BENVOLIO:
+And if he hear thee, thou wilt anger him.
+
+=== end sample ===
+
+step 8550/10000 | loss 0.1508
+step 8600/10000 | loss 0.1278
+step 8650/10000 | loss 0.2058
+step 8700/10000 | loss 0.1317
+step 8750/10000 | loss 0.0893
+step 8800/10000 | loss 0.1407
+step 8850/10000 | loss 0.1008
+step 8900/10000 | loss 0.1937
+step 8950/10000 | loss 0.1611
+step 9000/10000 | loss 0.0991
+
+=== sample at step 9000 ===
+: is he in Antium?
+
+Citizen:
+He is, and feasts the nobles of the state
+At his house this night.
+
+CORIOLANUS:
+Which is his house, beseech you?
+
+Citizen:
+This, here before you.
+
+CORIOLANUS:
+Thank you, sir: farewell.
+O world, thy slippery turns! Friends now fast sworn,
+Whose double bosoms
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+step 9050/10000 | loss 0.1637
+step 9100/10000 | loss 0.1915
+step 9150/10000 | loss 0.1377
+step 9200/10000 | loss 0.1463
+step 9250/10000 | loss 0.1034
+step 9300/10000 | loss 0.1187
+step 9350/10000 | loss 0.0802
+step 9400/10000 | loss 0.1728
+step 9450/10000 | loss 0.1264
+step 9500/10000 | loss 0.1152
+
+=== sample at step 9500 ===
+
+Towards him I made, but he was ware of me
+And stole into the covert of the wood:
+I, measuring his affections by my own,
+That most are busied when they're most alone,
+Pursued my humour not pursuing his,
+And gladly shunn'd who gladly fled from me.
+
+MONTAGUE:
+Many a morning hath he there been seen,
+With tears augmenting the fresh morning dew
+=== end sample ===
+
+step 9550/10000 | loss 0.1454
+step 9600/10000 | loss 0.1926
+step 9650/10000 | loss 0.1678
+step 9700/10000 | loss 0.0857
+step 9750/10000 | loss 0.1127
+step 9800/10000 | loss 0.1050
+step 9850/10000 | loss 0.0755
+step 9900/10000 | loss 0.1325
+step 9950/10000 | loss 0.2011
+step 10000/10000 | loss 0.0969
+
+=== sample at step 10000 ===
+:
+Tears then for babes; blows and revenge for me
+Richard, I bear thy name; I'll venge thy death,
+Or die renowned by attempting it.
+
+EDWARD:
+His name that valiant duke hath left with thee;
+His dukedom and his chair with me is left.
+
+RICHARD:
+Nay, if thou be that princely eagle's bird,
+Show thy descent by gazing 'gainst
+=== end sample ===
+
+Checkpoint saved to deepseek_checkpoint.pt
+Saving final checkpoint to deepseek_checkpoint.pt
+Checkpoint saved to deepseek_checkpoint.pt

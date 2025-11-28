@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Model Checkpoints (Too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Deployment
+deepseek_aws_deployment.zip
+
+# IDE
+.vscode/
+.idea/
