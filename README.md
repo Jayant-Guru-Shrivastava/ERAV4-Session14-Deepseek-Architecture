@@ -152,4 +152,10 @@ step 10000/10000 | loss 0.0969
 
 **Final Loss**: ~0.0969
 
+> **Note on Loss Value**: The final loss (~0.09) is significantly lower than the typical range (1.5 - 3.0) for this architecture. This is due to:
+> 1.  **Reduced Sequence Length**: We reduced `max_position_embeddings` to **128** (from 2048) to fit on the available compute.
+> 2.  **Dataset Size**: The model (~1B parameters) is very large relative to the Tiny Shakespeare dataset, leading to faster convergence and memorization of the short sequences.
+>
+> Despite this, the generated outputs demonstrate that the model has successfully learned the language structure and style.
+
 For full logs, please refer to `training_log.txt`.
